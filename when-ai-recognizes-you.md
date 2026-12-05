@@ -13,7 +13,7 @@ What makes this moment powerful is not intelligence alone, but memory and contex
 The system is no longer responding to a single prompt in isolation. Instead, it is
 drawing from accumulated interaction to shape its response.
 
-For users, this can feel validating. Being “understood” — even by a machine —
+For users, this can feel validating. Being “understood”  even by a machine 
 triggers familiarity and trust. At the same time, it raises important questions
 about data, privacy, and how much personal context an intelligent system should
 retain.
